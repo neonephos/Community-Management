@@ -1,105 +1,94 @@
-# Community Management und die Verbindungen zu anderen Abteilungen
+ # Community Management and Its Connections to Other Departments
 
-## Einleitung
+## Introduction
 
-Das Community Management spielt eine zentrale Rolle in der Koordination und Kommunikation innerhalb und außerhalb der Organisation. Es stellt sicher, dass alle Abteilungen und Projekte effektiv zusammenarbeiten und dass die Community aktiv und informiert bleibt. Dieses Dokument erläutert die Aufgaben des Community Managers und stellt die Verbindungen zu den anderen Abteilungen dar.
+Community management plays a central role in coordination and communication within and outside the organization. It ensures that all departments and projects work together effectively and that the community stays active and informed. This document outlines the tasks of the community manager and describes the connections to other departments.
 
-## Struktur der Community Meetings
+## Structure of Community Meetings
 
-Die Organisation und Moderation der Community Meetings umfasst drei verschiedene Treffen:
+The organization and moderation of community meetings include three different meetings:
 
-1. **Projektinternes Meeting:** Diskussion projektspezifischer Details.
+1. **Project-Internal Meeting:** Discussion of project-specific details.
 
-2. **NeoNephos-internes Meeting:** Abstimmung über Projektabhängigkeiten, Austausch relevanter Entwicklungen und Vorbereitung für den externen Community Call.
+2. **NeoNephos-Internal Meeting:** Coordination of project dependencies, exchange of relevant developments, and preparation for the external community call.
 
-3. **Externer Community Call:** Offenes Meeting für alle Interessierten, bei dem relevante Entwicklungsmeilensteine präsentiert und erreichte Ziele sowie zukünftige Pläne diskutiert werden.
+3. **External Community Call:** Open meeting for all interested parties, where relevant development milestones are presented and achieved goals as well as future plans are discussed.
 
-## Aufgaben des NeoNephos Community Managers
+## Tasks of the NeoNephos Community Manager
 
-1. **Projektkoordination und Statusabfrage**
-  - Regelmäßige Abfrage der Community Manager (CM) der Projekte bezüglich des aktuellen Stands und geplanter Aktivitäten.
-  - Erstellung einer Agenda für den externen CM Call basierend auf den gesammelten Informationen.
+1. **Project Coordination and Status Inquiry**
+   - Regular inquiries from the community managers (CMs) of the projects regarding the current status and planned activities.
+   - Creation of an agenda for the external CM call based on the collected information.
 
-2. **Kommunikation und Anforderungsmanagement**
+2. **Communication and Requirements Management**
+   - Constant contact with the CMs of the projects regarding requirements for the OSPO or NeoNephos.
 
-  - Ständiger Kontakt mit den CMs der Projekte bezüglich Anforderungen an das OSPO oder NeoNephos.
+3. **Organization of Meetings**
+   - Planning and conducting internal (SAP only), expanded (NeoNephos only), and external community meetings.
 
-3. **Organisation von Meetings**
-
-  - Planung und Durchführung von internen (SAP only), erweiterten (NeoNephs only) und externen Community Meetings.
-
-## Verbindungen anderer Abteilungen zum Community Management hin
+## Connections of Other Departments to Community Management
 
 ### Governing Board (Christian)
 
-**Abstimmung und Koordination:**
+**Coordination and Alignment:**
 
-- Projektstages und Controlling
-- Governing Board (GB) Aktivitäten
+- Project stages and controlling
+- Governing Board (GB) activities
 
-**Unterstützung:**
+**Support:**
 
-- Organisation und Moderation von GB-Meetings, Announcment von Community Meetings
-- Verwaltung von Projekt-Stages und Controlling-Aktivitäten
+- Organization and moderation of GB meetings, announcement of community meetings
+- Management of project stages and controlling activities
 
 ### Design (Anna)
 
-**Visuelle Repräsentation:**
+**Visual Representation:**
 
-- Logos, Event Design, Merch
+- Logos, event design, merchandise
 
-**Abstimmung und Bereitstellung:**
+**Coordination and Provision:**
 
-- Visuelles Material
-- Designanforderungen
+- Visual material
+- Design requirements
 
-**Unterstützung:**
+**Support:**
 
-- Erstellung von Merchandise und Eventdesigns
+- Creation of merchandise and event designs
 
 ### Development (Tristan)
 
-**Entwicklung und Wartung:**
+**Development and Maintenance:**
 
-- Webseiten, Analytics-Tools
+- Websites, analytics tools
 
-**Bereitstellung und Unterstützung:**
+**Provision and Support:**
 
-- Tools: GitHub, Forms, Onboarding-Prozesse
+- Tools: GitHub, forms, onboarding processes
 
-**Implementierung:**
+**Implementation:**
 
-- Lifecycle von Projekten und Abbildung der aktuellen Stage
+- Lifecycle of projects and mapping of the current stage
 
-**Unterstützung:**
+**Support:**
 
-- Abbildung der projekteigenen Stages auf die NeoNephos Stages
+- Mapping of project-specific stages to NeoNephos stages
 
-### Outreach Commitee
+### Outreach Committee
 
-**Planung und Durchführung von Events**
+**Planning and Execution of Events**
 
-**Verbreitung von Neuigkeiten und Updates über Social Media und Zulip**
+**Dissemination of News and Updates via Social Media and Zulip**
 
-**Erstellung und Veröffentlichung von Posts und News**
+**Creation and Publication of Posts and News**
 
+### Processes (Tristan)
 
-### Prozesse (Tristan)
+**Mapping the Lifecycle of Projects**
 
-**Abbildung des Lifecycles von Projekten**
+**Adapting/Changing Processes When Transitioning to a NeoNephos Stage**
 
-**Anpassung / Veränderung von Prozessen beim Wechsel in eine NeoNephos Stage**
+## Summary
 
-## Zusammenfassung
+Community management is an integral part of the organization, bridging various departments and projects. Through continuous communication and coordination, it ensures that all actors are up-to-date and that the goals of the community are achieved. Collaboration with the Governing Board, Design, Development, Outreach Committee, and Governance is essential for the success of community management.
 
-Das Community Management ist ein integraler Bestandteil der Organisation und verbindet verschiedene Abteilungen und Projekte miteinander. 
-Durch die kontinuierliche Kommunikation und Koordination wird sichergestellt, dass alle Akteure auf dem neuesten Stand sind und die Ziele der Community erreicht werden. 
-Die Zusammenarbeit mit Governing Board, Design, Development, Outreach Commitee und Governance ist essenziell für den Erfolg des Community Managements.
-
-
-
-
-
-
-Das Community Management ist ein integraler Bestandteil der Organisation und verbindet verschiedene Abteilungen und Projekte miteinander. Durch die kontinuierliche Kommunikation und Koordination wird sichergestellt, dass alle Akteure auf dem neuesten Stand sind und die Ziele der Community erreicht werden. Die Zusammenarbeit mit Governing Board, Design, Development, Outreach Commitee und Governance ist essenziell für den Erfolg des Community Managements.
-
+The community management is an integral part of the organization, bridging various departments and projects. Through continuous communication and coordination, it ensures that all actors are up-to-date and that the goals of the community are achieved. Collaboration with the Governing Board, Design, Development, Outreach Committee, and Governance is essential for the success of community management.
