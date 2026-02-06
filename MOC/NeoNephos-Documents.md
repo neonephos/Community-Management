@@ -9,7 +9,8 @@ Eine Übersichtsseite mit Ansprechpartner und Links zu den GitHub Repos:
 
 ---
 
-** The document below was written by Tristan https://github.com/apeirora/community/blob/6e421ffd83a03d875b905b39e3b4575cdf7003e6/Project/Required_Documents_Overview.md **
+**The document below was written by Tristan** 
+Source: https://github.com/apeirora/community/blob/6e421ffd83a03d875b905b39e3b4575cdf7003e6/Project/Required_Documents_Overview.md
 
 # Required Documents Overview
 
