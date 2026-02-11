@@ -11,20 +11,31 @@ The organization and moderation of community meetings include three different me
 1. **Project-Internal Meeting:** Discussion of project-specific details.
 
 2. **NeoNephos-Internal Meeting:** Coordination of project dependencies, exchange of relevant developments, and preparation for the external community call.
+   
+4. **Town Hall Meetings:** Projects show updates, discuss important steps ...
 
-3. **External Community Call:** Open meeting for all interested parties, where relevant development milestones are presented and achieved goals as well as future plans are discussed.
+5. **External Community Call:** Open meeting for all interested parties, where relevant development milestones are presented and achieved goals as well as future plans are discussed.
+
+Community topics are important in other meetings like TAC, TSC and Governing Board as well and needs coordination / sync with the Community Manager. But those meetings are not Community Focus Meetings.
 
 ## Tasks of the NeoNephos Community Manager
 
 1. **Project Coordination and Status Inquiry**
    - Regular inquiries from the community managers (CMs) of the projects regarding the current status and planned activities.
-   - Creation of an agenda for the external CM call based on the collected information.
+   - Creation of an agenda for relevant CM calls based on the collected information.
 
 2. **Communication and Requirements Management**
-   - Constant contact with the CMs of the projects regarding requirements for the OSPO or NeoNephos.
+   - Constant contact with the CMs of the projects regarding requirements for the OSPO or NeoNephos (+Outreach).
+   - Moderate releavant communication channels and stay updated what is discussed in tools like Zulip, Teams, ...
+   - Collect all communication tools, get an overview of used comm tool.
 
 3. **Organization of Meetings**
-   - Planning and conducting internal (SAP only), expanded (NeoNephos only), and external community meetings.
+   - Planning and conducting internal (SAP only), expanded (NeoNephos only), and external community meetings (+other relevant meetings like TAC, TSC).
+
+4. **Outbound Requests by NeoNephos projects**
+   - Give guidance to the requester
+   - Due dilligence (SAP and LFEU/NeoNephos)
+   - Publication of the projects
 
 ## Connections of Other Departments to Community Management
 
@@ -69,9 +80,6 @@ The organization and moderation of community meetings include three different me
 
 - Lifecycle of projects and mapping of the current stage
 
-**Support:**
-
-- Mapping of project-specific stages to NeoNephos stages
 
 ### Outreach Committee
 
@@ -79,7 +87,7 @@ The organization and moderation of community meetings include three different me
 
 **Dissemination of News and Updates via Social Media and Zulip**
 
-**Creation and Publication of Posts and News**
+**Creation and Publication of Press releases, Postings and News**
 
 ### Processes (Tristan)
 
