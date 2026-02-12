@@ -4,19 +4,44 @@
 
 Community management plays a central role in coordination and communication within and outside the organization. It ensures that all departments and projects work together effectively and that the community stays active and informed. This document outlines the tasks of the community manager and describes the connections to other departments.
 
-## Structure of Community Meetings
+### **Relevant Meetings for a NeoNephos Community Manager**
 
-The organization and moderation of community meetings include three different meetings:
+#### **Participation**
 
-1. **Project-Internal Meeting:** Discussion of project-specific details.
+**Project-Internal Meetings**
+   - **Purpose**: Follow the discussion of project-specific details.
+   - **Role**: Stay informed about the agenda and important milestones of the projects.
 
-2. **NeoNephos-Internal Meeting:** Coordination of project dependencies, exchange of relevant developments, and preparation for the external community call.
-   
-4. **Town Hall Meetings:** Projects show updates, discuss important steps ...
+**Technical Advisory Committee (TAC)**
+   - **Purpose**: Discuss and coordinate technical aspects and standards.
+   - **Role**: Ensure community topics are synchronized and represented.
 
-5. **External Community Call:** Open meeting for all interested parties, where relevant development milestones are presented and achieved goals as well as future plans are discussed.
+**Technical Steering Committee (TSC)**
+   - **Purpose**: Oversee technical direction and coordinate development efforts.
+   - **Role**: Coordinate community topics and ensure alignment with technical goals.
 
-Community topics are important in other meetings like TAC, TSC and Governing Board as well and needs coordination / sync with the Community Manager. But those meetings are not Community Focus Meetings.
+**Governing Board**
+   - **Purpose**: Oversee the overall strategic direction and governance of NeoNephos.
+   - **Role**: Ensure community topics are presented and aligned with the organization's strategic goals.
+
+**Town Hall Meetings**
+   - **Purpose**: Projects showcase updates and discuss important steps.
+   - **Role**: Participate to stay updated on project progress and contribute to discussions as needed.
+
+#### **Organization and Moderation**
+
+**NeoNephos-Internal Meeting**
+   - **Purpose**: Coordination of project dependencies and exchange of relevant developments.
+   - **Role**: Prepare for the external community call and ensure smooth coordination among projects.
+
+**Community Call**
+   - **Purpose**: Open meeting for all interested parties, presenting relevant development milestones, achieved goals, and future plans.
+   - **Role**: Facilitate discussions, present updates, and ensure effective communication with the community.
+
+#### **Summary**
+
+The Community Manager's role involves participating in various meetings to stay informed and aligned with project developments, organizing community-focused meetings, and ensuring synchronization of community topics across different committees and boards.
+
 
 ## Tasks of the NeoNephos Community Manager
 
