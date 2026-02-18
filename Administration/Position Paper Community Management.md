@@ -48,17 +48,22 @@ The Community Manager's role involves participating in various meetings to stay 
 1. **Project Coordination and Status Inquiry**
    - Regular inquiries from the community managers (CMs) of the projects regarding the current status and planned activities.
    - Creation of an agenda for relevant CM calls based on the collected information.
+   - Create a reporting on all project activities 
 
 2. **Communication and Requirements Management**
    - Constant contact with the CMs of the projects regarding requirements for the OSPO or NeoNephos (+Outreach).
    - Moderate releavant communication channels and stay updated what is discussed in tools like Zulip, Teams, ...
    - Collect all communication tools, get an overview of used comm tool.
+   - Compile information from the projects which can be published on all relevant Social Media channels like LinkedIn, Website, Blog(s) and Podcasts
+   - Support publication of research papers
+   - Ensure that the communication within the community follows ethical rules (Code of Conduct)
+   - Gather requirements from the community with regards to processes and documentation
 
 3. **Organization of Meetings**
-   - Planning and conducting internal (SAP only), expanded (NeoNephos only), and external community meetings (+other relevant meetings like TAC, TSC).
+   - Planning and conducting internal (SAP only), expanded (NeoNephos only), and external community meetings.
 
 4. **Outbound Requests by NeoNephos projects**
-   - Give guidance to the requester
+   - Give guidance to open source publications
    - Due dilligence (SAP and LFEU/NeoNephos)
    - Publication of the projects
 
