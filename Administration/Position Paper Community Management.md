@@ -91,11 +91,11 @@ The Community Manager's role involves participating in various meetings to stay 
 
 - Creation of merchandise and event designs
 
-### Development (Tristan)
+### Development & General Management (Tristan)
 
 **Development and Maintenance:**
 
-- Websites, analytics tools
+- Websites, reporting tools, more
 
 **Provision and Support:**
 
@@ -105,7 +105,10 @@ The Community Manager's role involves participating in various meetings to stay 
 
 - Lifecycle of projects and mapping of the current stage
 
+**General Management:**
 
+- Drafting strategic working proposals such as for the Outreach Committee or Ambassador programs
+  
 ### Outreach Committee
 
 **Planning and Execution of Events**
