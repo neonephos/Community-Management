@@ -1,4 +1,4 @@
- # Community Management and Its Connections to Other Departments
+ # Position Paper Community Manager for NeoNephos
 
 ## Introduction
 
