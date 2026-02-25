@@ -18,9 +18,11 @@ The NeoNephos Community Manager ensures alignment, transparency, and collaborati
 - Ensure the efficient handling of inbound requests, including publications, due‑diligence activities, and community inquiries.
 
 ## 3. Cross-Functional Collaboration
-The Community Manager serves as the connective layer between several key organizational actors.
+The Community Manager acts as a connective layer who fosters alignment, communication, and collaboration across all organizational groups and stakeholders. 
 
-### Leadership & Governance
+Those groups are:
+
+### Leadership and Governance Committee Roles
 - **Governing Board** – strategic alignment, community visibility, escalations  
 - **Technical Steering Committee (TSC)** – roadmap alignment, cross-project impacts  
 - **Technical Advisory Committee (TAC)** – technical standards, architectural coherence  
@@ -31,7 +33,7 @@ The Community Manager serves as the connective layer between several key organiz
 - **Outreach Committee** – communication, social media, ecosystem engagement  
 - **OSPO & Legal** – open-source compliance and publication processes  
 
-### Community
+### External Community Network
 - External contributors  
 - Partner organizations  
 - Open-source foundation representatives  
