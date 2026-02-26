@@ -22,7 +22,7 @@ The Community Manager acts as a connective layer who fosters alignment, communic
 
 Those groups are:
 
-### Leadership and Governance Committee Roles
+### Governance and Executive Oversight Team
 - **Governing Board** – strategic alignment, community visibility, escalations  
 - **Technical Steering Committee (TSC)** – roadmap alignment, cross-project impacts  
 - **Technical Advisory Committee (TAC)** – technical standards, architectural coherence  
@@ -34,11 +34,11 @@ Those groups are:
 - **OSPO & Legal** – open-source compliance and publication processes  
 
 ### External Community Network
-- External contributors  
+- Independent experts and external contributors 
 - Partner organizations  
-- Open-source foundation representatives  
+- Representatives from relevant open‑source foundations  
 
-## 4. Meetings & Steering Responsibilities
+## 4. Overview of the Community Manager’s Steering and Meeting Responsibilities
 
 ### 4.1 Participation in Organizational Committees
 
@@ -60,18 +60,16 @@ Those groups are:
 
 
 ### 4.3 Expected Outputs
-- Concise meeting summaries  
-- Action item tracking  
-- Updated cross-project status overview  
-- Communication-ready content (website, blog, newsletters, social posts)
+- Action item oversight and progress tracking 
+- Up‑to‑date cross‑project overview highlighting dependencies, achievements, and alignment needs 
+- Coordinate communication‑ready deliverables for web, blog, newsletter, and social channels
 
 ## 5. Responsibilities & Deliverables
 
 ### 5.1 Project Coordination & Monitoring
-- Maintain a monthly consolidated project status report across all NeoNephos projects  
-- Collect and validate inputs from all project CMs  
-- Maintain a central dashboard for metrics and documentation  
-- Track risks, deadlines, milestones, and community signals  
+- Collect, verify, and consolidate updates from each project’s Community Manager
+- Oversee a unified dashboard that tracks metrics, documentation, and project resources
+- Continuously track risks, timelines, milestones, and community indicators to identify needed interventions
 
 ### 5.2 Communication & Community Engagement
 - Monitor and moderate communication channels (Zulip, Teams)  
