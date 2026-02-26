@@ -29,7 +29,7 @@ Those groups are:
 
 ### Execution Teams
 - **Project Community Managers (CMs)** – project status, needs, updates  
-- **Design / Development Teams** – early insights into technical changes  
+- **Design / Development Teams** – collaborate closely to gain early insights into upcoming changes and coordinate activities together.
 - **Outreach Committee** – communication, social media, ecosystem engagement  
 - **OSPO & Legal** – open-source compliance and publication processes  
 
