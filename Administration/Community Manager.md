@@ -72,11 +72,11 @@ Those groups are:
 - Continuously track risks, timelines, milestones, and community indicators to identify needed interventions
 
 ### 5.2 Communication & Community Engagement
-- Monitor and moderate communication channels (Zulip, Teams)  
-- Ensure timely handling of inquiries and escalations  
-- Maintain a unified communication calendar  
-- Curate and publish community-facing content (social posts, blogs, milestones, podcasts)  
-- Ensure adherence to the NeoNephos Code of Conduct  
+- Oversee community channels to facilitate constructive discussions and maintain a healthy communication environment
+- Manage inquiries and escalations to ensure prompt resolution and stakeholder alignment
+- Coordinate a central communication calendar to harmonize announcements and content releases
+- Develop and publish high‑quality, community‑oriented content for blogs, social media, milestones, and podcasts
+- Uphold and champion the NeoNephos Code of Conduct within all community activities
 
 ### 5.3 Process & Documentation Stewardship
 - Maintain documentation standards for community processes  
