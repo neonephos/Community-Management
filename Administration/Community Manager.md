@@ -45,9 +45,9 @@ Those groups are:
 | Meeting | Purpose | Community Manager Contribution |
 |--------|----------|--------------------------------|
 | **Project Internal Meetings** | Track technical and project progress | Gather insights, identify dependencies, surface risks |
-| **TAC** | Standards & architecture | Represent community needs, ensure documentation clarity |
-| **TSC** | Technical direction | Sync roadmap with community communications |
-| **Governing Board** | Strategic decisions | Report achievements, raise community needs |
+| **TAC** | Standards & architecture | Represent community needs |
+| **TSC** | Technical direction | Sync with project community managers |
+| **Governing Board** | Strategic decisions | Communicate community concerns, requirements, and achievements at a strategic level | 
 | **Town Halls** | Share major updates | Share highlights, gather feedback |
 
 ### 4.2 Meetings the CM Organizes or Moderates
@@ -55,26 +55,19 @@ Those groups are:
 | Meeting | Audience | Role |
 |--------|-----------|------|
 | **Community Call (public)** | All community members | Moderate, present updates, foster communication |
-| **Ad-hoc Working Sessions** | Project CMs, Outreach | Resolve issues, coordinate publication or process topics |
-| **NeoNephos-internal Meeting** | Internal stakeholders | Prepare agendas, ensure cross-project alignment |
+| **NeoNephos-internal Meeting** | Internal stakeholders | Prepare the agenda for the external community call and ensure cross-project alignment |
 
-
-### 4.3 Expected Outputs
-- Action item oversight and progress tracking 
-- Up‑to‑date cross‑project overview highlighting dependencies, achievements, and alignment needs 
-- Coordinate communication‑ready deliverables for web, blog, newsletter, and social channels
 
 ## 5. Responsibilities & Deliverables
 
 ### 5.1 Project Coordination & Monitoring
-- Collect, verify, and consolidate updates from each project’s Community Manager
-- Oversee a unified dashboard that tracks metrics, documentation, and project resources
-- Continuously track risks, timelines, milestones, and community indicators to identify needed interventions
-
+- Regularly request status updates and activity plans from project community managers (CMs).
+- Compile agendas for CM calls based on the collected information.
+- Consolidate submitted project insights to support consistent reporting.
+  
 ### 5.2 Communication & Community Engagement
 - Oversee community channels to facilitate constructive discussions and maintain a healthy communication environment
-- Manage inquiries and escalations to ensure prompt resolution and stakeholder alignment
-- Coordinate a central communication calendar to harmonize announcements and content releases
+- Oversee a unified communication calendar and help to determine the scheduling of announcements and content releases.
 - Develop and publish high‑quality, community‑oriented content for blogs, social media, milestones, and podcasts
 - Uphold and champion the NeoNephos Code of Conduct within all community activities
 
