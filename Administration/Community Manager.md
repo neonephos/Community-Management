@@ -13,7 +13,7 @@ The NeoNephos Community Manager ensures alignment, transparency, and collaborati
 - Enable efficient decision‑making through well‑prepared meetings and a structured flow of information.
   
 ### Operational Objectives
-- Maintain consistent sync between project CMs, Outreach, TAC, TSC, and the Governing Board.
+- Maintain consistent sync between project CMs, Outreach and TSC.
 - Support standardized, timely, and consistent updates and reports across all projects
 - Ensure the efficient handling of inbound requests, including publications, due‑diligence activities, and community inquiries.
 
