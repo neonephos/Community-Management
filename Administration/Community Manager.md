@@ -66,68 +66,24 @@ Those groups are:
 - Consolidate submitted project insights to support consistent reporting.
   
 ### 5.2 Communication & Community Engagement
-- Oversee community channels to facilitate constructive discussions and maintain a healthy communication environment
+- Supervise community channels to facilitate constructive discussions and maintain a healthy communication environment
 - Oversee a unified communication calendar and help to determine the scheduling of announcements and content releases.
-- Develop and publish high‑quality, community‑oriented content for blogs, social media, milestones, and podcasts
-- Uphold and champion the NeoNephos Code of Conduct within all community activities
-
-### 5.3 Process & Documentation Stewardship
-- Maintain documentation standards for community processes  
-- Collect community requirements to improve documentation or governance  
-- Evaluate and propose improvements to communication/collaboration tools  
-- Support documentation harmonization and tool consolidation  
-
-### 5.4 Handling Outbound Requests
+- Partner with teams and contributors to bring high‑quality, community‑oriented content to blogs, social media, milestones, and podcasts.
+- Promote awareness of ethical communication standards while reporting any deviations from the Code of Conduct.
+  
+### 5.3 Handling Outbound Requests
 - Guide teams through publication workflows  
 - Support internal and external due diligence  
-- Provide “publication readiness” checks (license, compliance, documentation completeness)  
+- Provide “publication readiness” checks 
 
-## 6. Tooling & Systems Ownership
-The Community Manager acts as process owner or co-owner for:
-- Community communication tools (Zulip, Teams, mailing lists)  
-- NeoNephos project directories and information hubs  
-- Reporting dashboards and templates  
-- Communication guidelines and templates  
-- Onboarding processes for new contributors or projects  
 
-Governance responsibilities include:
-- Deciding which channels are official  
-- Ensuring structured onboarding/offboarding  
-- Maintaining communication hygiene (naming conventions, archiving, moderation rules)  
+## 6. KPIs & Success Metrics
 
-## 7. KPIs & Success Metrics
+### Engagement Metrics
+- Participation in community calls and meetings
+- Growth of active contributors and members
+- Activity across communication channels (messages, active users)
+- Number of successful publications and social media activities  
 
-### Engagement
-- Attendance rate in community calls and meetings  
-- Growth of contributors and community members  
-- Channel activity metrics (messages, active users)  
-
-### Operational Excellence
-- On-time delivery of project status reports  
-- Consistent updates from project CMs  
-- Reduction of duplicated or outdated documentation  
-
-### Quality & Compliance
-- Number of successful publications supported  
-- Process compliance (Code of Conduct, governance rules)  
-- Quality of external communication materials  
-
-## 8. Risks & Mitigation Strategies
-
-| Risk | Mitigation |
-|------|-------------|
-| Inconsistent project updates | Standardized templates, reminder cadence |
-| Fragmented communication tools | Tooling roadmap, consolidation proposals |
-| Low engagement | New meeting formats, interactive segments |
-| Misalignment between technical & community messaging | Regular syncs with TAC/TSC |
-| Compliance delays | Early involvement, checklists |
-
-## 9. Future Outlook
-As NeoNephos grows, the Community Manager role will evolve into a central pillar supporting:
-- Ecosystem-wide observability (dashboards, health metrics)  
-- A unified communication platform  
-- Automated reporting structures  
-- Scalable contributor-onboarding pathways  
-- A maturity model for community processes  
-
-This evolution strengthens visibility, trust, and engagement across the NeoNephos ecosystem.
+# Summary
+Community management is a vital function within NeoNephos, connecting different departments and projects while ensuring clear communication and coordinated execution. Through continuous engagement with the Governing Board, Design, Development, Outreach Committee, Governance, and the broader community, the Community Manager ensures alignment, transparency, and progress toward shared goals.
