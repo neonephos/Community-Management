@@ -1,7 +1,7 @@
 # NeoNephos Community Manager
 
 ## 1. Purpose of the Role
-The NeoNephos Community Manager ensures alignment, transparency, and collaboration across the NeoNephos ecosystem. The role connects technical teams, leadership bodies, project-level community managers, and the broader open-source community. It combines **communication governance**, **project coordination**, **community engagement**, and **process stewardship** to maintain a healthy and productive ecosystem.
+The NeoNephos Community Manager ensures alignment, transparency, and collaboration across the NeoNephos ecosystem. The role connects technical teams, leadership bodies, project-level community managers, and the broader open-source community. It combines **communication governance**, **project coordination** and **community engagement** to maintain a healthy and productive ecosystem.
 
 ## 2. Role Objectives
 
