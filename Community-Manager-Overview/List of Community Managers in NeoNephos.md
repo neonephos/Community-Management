@@ -15,3 +15,12 @@
 | Open Micro Frontend Platform | tino.butz@sap.com | tba |
 | Open Resource Discovery | Simon Heimler, franziska.schiradin@sap.com | tba |  |
 | Platform Mesh | mirza.kopic@sap.com, Sebastian Echterhölter | tba |  |
+
+
+Frank Heine hat folgende Kollegen benannt:
+
+Garden Linux: Thomas Mangold
+Gardener IronCore: Matus Taraba 
+Cloud Orchestrator / MCPs / OCM: Maximilian Braun / Daniel Lou
+Gardener: Niclas Moldenhauer / Dominic Kistner 
+SapMachine/SAPJVM: Christoph Langer / Mitja Sailer
