@@ -19,8 +19,8 @@
 
 Frank Heine hat folgende Kollegen benannt:
 
-Garden Linux: Thomas Mangold
-Gardener IronCore: Matus Taraba 
-Cloud Orchestrator / MCPs / OCM: Maximilian Braun / Daniel Lou
-Gardener: Niclas Moldenhauer / Dominic Kistner 
-SapMachine/SAPJVM: Christoph Langer / Mitja Sailer
+- Garden Linux: Thomas Mangold
+- Gardener IronCore: Matus Taraba 
+- Cloud Orchestrator / MCPs / OCM: Maximilian Braun / Daniel Lou
+- Gardener: Niclas Moldenhauer / Dominic Kistner 
+- SapMachine/SAPJVM: Christoph Langer / Mitja Sailer
