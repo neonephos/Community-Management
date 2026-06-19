@@ -1,10 +1,10 @@
 
 | Project | Contact | Community Manager | Comment |
 | --- | --- | --- | --- |
-| CobaltCore | Michael Schmidt, Arno Uhlig | tba | Ivo Gosemann: "need to find a colleague to fill this position" |
-| Garden Linux | Andre Russ, pavel.pavlov@sap.com | tba |  |
+| CobaltCore | Michael Schmidt, Arno Uhlig | tba | Ivo angefragt am 19.6. |
+| Garden Linux | Andre Russ, pavel.pavlov@sap.com | tba | Pavel angefragt am 19.6. |
 | Gardener | Johannes Scheerer, niclas.moldenhauer@sap.com | Orlin Vasilev |  |
-| Greenhouse | Ivo Gosemann, fabian.ruff@sap.com | tba |  |
+| Greenhouse | Ivo Gosemann, fabian.ruff@sap.com | tba | Ivo angefragt am 19.6. |
 | IronCore | Andreas Fritzler, andreas.schlosser@sap.com | tba |  |
 | Katalis | roberto.querio@telecomitalia.it | tba | |
 | Konfidence | Sarah Mueller, niklas.schoenberger@sap.com | Mueller, Sarah sarah.mueller01@sap.com |
