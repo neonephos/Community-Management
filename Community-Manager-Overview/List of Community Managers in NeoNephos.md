@@ -6,7 +6,7 @@
 | Gardener | Johannes Scheerer, niclas.moldenhauer@sap.com | Orlin Vasilev |  |
 | Greenhouse | Ivo Gosemann, fabian.ruff@sap.com | tba |  |
 | IronCore | Andreas Fritzler, andreas.schlosser@sap.com | tba |  |
-| Katalis |  | tba |  |
+| Katalis | roberto.querio@telecomitalia.it | tba | |
 | Konfidence | Sarah Mueller, niklas.schoenberger@sap.com | Mueller, Sarah sarah.mueller01@sap.com |
 | Luigi | Pracht, Philipp philipp.pracht@sap.com | Pracht, Philipp philipp.pracht@sap.com |  |
 | Open Component Model | Jakob Möller, mirza.kopic@sap.com gerald.morrison@sap.com maximilian.braun@sap.com fabian.burth@sap.com | tba |  |
