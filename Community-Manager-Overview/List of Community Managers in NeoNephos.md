@@ -11,10 +11,10 @@
 | Luigi | Pracht, Philipp philipp.pracht@sap.com | Pracht, Philipp philipp.pracht@sap.com |  |
 | Open Component Model | Jakob Möller, mirza.kopic@sap.com gerald.morrison@sap.com maximilian.braun@sap.com fabian.burth@sap.com | tba | Jakob ist bis zum 30.6. ausser Haus |
 | Open Control Plane | Maximillian Braun, Stefan Kelch, johannes.ott@sap.com ingo.kober@sap.com | Techritz, Maximilian maximilian.techritz@sap.com |  |
-| Open Key Chain Manager | Aysan Mazloumi, erwin.margewitsch@sap.com | tba |  |
-| Open Micro Frontend Platform | tino.butz@sap.com | tba |
-| Open Resource Discovery | Simon Heimler, franziska.schiradin@sap.com | tba |  |
-| Platform Mesh | mirza.kopic@sap.com, Sebastian Echterhölter | tba |  |
+| Open Key Chain Manager | Aysan Mazloumi, erwin.margewitsch@sap.com | tba | Kein Kontakt vorhanden über GitHub |
+| Open Micro Frontend Platform | tino.butz@sap.com | tba | Kontakt herausfinden |
+| Open Resource Discovery | Simon Heimler, franziska.schiradin@sap.com | tba | Kontakt herausfinden |
+| Platform Mesh | mirza.kopic@sap.com, Sebastian Echterhölter | tba | Kontakt herausfinden |
 
 
 Frank Heine hat folgende Kollegen benannt:
