@@ -12,15 +12,16 @@
 | Gardener | Johannes Scheerer, niclas.moldenhauer@sap.com | Orlin Vasilev |
 | Greenhouse | Ivo Gosemann, fabian.ruff@sap.com |  tba   |
 | Immersive DC | f.froebel@sap.com | tba   |
-| IronCore | [Andreas Fritzler](mailto:andreas.schlosser@sap.com) |  tba  |
+| IronCore | Andreas Fritzler, andreas.schlosser@sap.com |  tba  |
 | Knowledge Graph |     | tba   |
 | Konfidence | Sarah Mueller, niklas.schoenberger@sap.com |  Mueller, Sarah <sarah.mueller01@sap.com>  | |
+| Luigi | Pracht, Philipp <philipp.pracht@sap.com> | Pracht, Philipp <philipp.pracht@sap.com> | |
 | Metal API |     |  tba   |
 | OCM, including Open Delivery Gear | Jakob Möller, mirza.kopic@sap.com gerald.morrison@sap.com maximilian.braun@sap.com fabian.burth@sap.com |  tba    |
 | ODG | tba   |   tba   |
+| Open Control Plane | Maximillian Braun, Stefan Kelch, johannes.ott@sap.com ingo.kober@sap.com  | Techritz, Maximilian <maximilian.techritz@sap.com> | fka OpenMCP |
 | OpenBao | maximilian.lenkeit@sap.com erwin.margewitsch@sap.com |  tba  |
 | OpenKCM | Aysan Mazloumi, erwin.margewitsch@sap.com | tba   |
-| openMCP, including open source crossplane provider | Maximillian Braun, Stefan Kelch, johannes.ott@sap.com ingo.kober@sap.com | Maximilian Techritz |
 | Open Micro-Frontend Platform | tino.butz@sap.com | tba   |
 | Open Resource Discovery | Simon Heimler, franziska.schiradin@sap.com | tba   |
 | OSPO / NeoNephos | christian.neu@sap.com | tba   |
