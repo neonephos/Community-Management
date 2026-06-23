@@ -6,7 +6,7 @@
 | Gardener                        | Johannes Scheerer (johannes.scheerer@sap.com), Niclas Moldenhauer (niclas.moldenhauer@sap.com) | Orlin Vasilev (orlin.vasilev@sap.com) |                                    |
 | Greenhouse                      | Uwe Mayer (uwe.mayer01@sap.com)                                             | Uwe Mayer (uwe.mayer01@sap.com)            |                                    |
 | IronCore                        | Andreas Fritzler (andreas.fritzler@sap.com), Andreas Schlosser (andreas.schlosser@sap.com) | Andreas Fritzler (andreas.fritzler@sap.com) |                                    |
-| Katalis                         | Roberto Querio (roberto.querio@telecomitalia.it)                            | TBD                                       |                                    |
+| Katalis                         | Roberto Querio (roberto.querio@telecomitalia.it)                            | Roberto Querio (roberto.querio@telecomitalia.it)                                    |                                    |
 | Konfidence                      | Sarah Mueller (sarah.mueller01@sap.com), Niklas Schoenberger (niklas.schoenberger@sap.com) | Sarah Mueller (sarah.mueller01@sap.com) |                                    |
 | Luigi                           | Philipp Pracht (philipp.pracht@sap.com)                                     | Philipp Pracht (philipp.pracht@sap.com)    |                                    |
 | Open Component Model            | Jakob Möller, Mirza Kopic (mirza.kopic@sap.com), Gerald Morrison (gerald.morrison@sap.com), Maximilian Braun (maximilian.braun@sap.com), Fabian Burth (fabian.burth@sap.com) | TBD | Jakob unavailable until 30.06      |
