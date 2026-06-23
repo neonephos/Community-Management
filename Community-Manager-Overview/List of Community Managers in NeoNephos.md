@@ -10,8 +10,8 @@
 | Konfidence                      | Sarah Mueller (sarah.mueller01@sap.com), Niklas Schoenberger (niklas.schoenberger@sap.com) | Sarah Mueller (sarah.mueller01@sap.com) |                                    |
 | Luigi                           | Philipp Pracht (philipp.pracht@sap.com)                                     | Philipp Pracht (philipp.pracht@sap.com)    |                                    |
 | Open Component Model            | Jakob Möller, Gerald Morrison (gerald.morrison@sap.com) | TBD |     |
-| Open Control Plane              | Maximilian Braun (maximilian.braun@sap.com), Stefan Kelch, Johannes Ott (johannes.ott@sap.com), Ingo Kober (ingo.kober@sap.com) | Maximilian Techritz (maximilian.techritz@sap.com) | |
-| Open Key Chain Manager          | Aysan Mazloumi, Erwin Margewitsch (erwin.margewitsch@sap.com)               | TBD                                       | No GitHub contact available        |
-| Open Micro Frontend Platform    | Tino Butz (tino.butz@sap.com)                                               | TBD                                       | Contact needs to be identified     |
+| Open Control Plane              | Maximilian Braun (maximilian.braun@sap.com) | Maximilian Techritz (maximilian.techritz@sap.com) | |
+| Open Key Chain Manager          | Nicolae Nicora               | TBD                                       | No GitHub contact available        |
+| Open Micro Frontend Platform    | Tino Butz (tino.butz@sap.com), Sebastian Echterhölter                                                | TBD                                       | Contact needs to be identified     |
 | Open Resource Discovery         | Simon Heimler, Franziska Schiradin (franziska.schiradin@sap.com)            | TBD                                       | Contact needs to be identified     |
 | Platform Mesh                   | Mirza Kopic (mirza.kopic@sap.com), Sebastian Echterhölter                   | TBD                                       | Contact needs to be identified     |
