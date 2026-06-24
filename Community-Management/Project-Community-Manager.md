@@ -2,9 +2,9 @@
 &nbsp;
 | Name | Project Contact | Community Manager | Comment |
 | --- | --- | --- | --- |
-| Apeiro Reference Architecture | andreas.schlosser@sap.com | tba  |
+| Apeiro Reference Architecture | [Andreas Schlosser](andreas.schlosser@sap.com) | tba  |
 | Ceph Storage |     |  tba  |
-| CobaltCore | Michael Schmidt, Arno Uhlig,  |  tba  | Ivo Gosemann need to find a colleague to fill this position |
+| CobaltCore | [Michael Schmidt](michael02.schmidt@sap.com) (Lead) <br> [Arno Uhlig](arno.uhlig@sap.com),  |  tba  | Ivo Gosemann need to find a colleague to fill this position |
 | Confidential Computing |     |  tba  |
 | Crypto Broker | Andre Stephan, Anselme, maximilian.lenkeit@sap.com erwin.margewitsch@sap.com | tba   |
 | DC Design & Reference Architecture | michael.schuster@sap.com | tba  |
